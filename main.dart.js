@@ -34877,9 +34877,9 @@ n=B.m.ma(r,"\n",q+s)
 if(n<0)n=r.length
 r=B.m.aa(r,0,o)+B.m.cQ(r,n)}},
 bw7(){var s=Date.now(),r=A.hS(new A.W(s,0,!1))
-if(r<12)return"Bom dia, tudo bem?"
-if(r<18)return"Boa tarde, tudo bem?"
-return"Boa noite, tudo bem?"},
+if(r<12)return"Bom dia"
+if(r<18)return"Boa tarde"
+return"Boa noite"},
 bCh(a,b,c,d,e,f){var s,r,q,p,o,n,m,l=A.aS(t.S),k=A.b([],t.VH)
 for(s=c.length,r=0;r<c.length;c.length===s||(0,A.B)(c),++r){q=c[r]
 if(l.D(0,q.a))k.push(q)}B.i.dz(k,new A.bu_())
@@ -123282,7 +123282,7 @@ break}s=3
 return A.i(A.Zv(),$async$Bf)
 case 3:o=b
 if(o==null||o.length===0){s=1
-break}if(o!=="20261128145344")p.skC(!0)
+break}if(o!=="20261128191016")p.skC(!0)
 case 1:return A.q(q,r)}})
 return A.r($async$Bf,r)},
 Kx(){var s=0,r=A.t(t.NY),q,p=this,o
@@ -123292,7 +123292,7 @@ return A.i(A.Zv(),$async$Kx)
 case 3:o=b
 if(o==null||o.length===0){q=B.bex
 s=1
-break}if(o==="20261128145344"){q=B.bev
+break}if(o==="20261128191016"){q=B.bev
 s=1
 break}p.skC(!0)
 q=B.bew
@@ -126671,53 +126671,53 @@ $2(a,b){var s=null
 return A.f("Erro ao carregar mensagens: "+A.m(a),s,s,s,s,s,s,s,s)},
 $S:33}
 A.b9c.prototype={
-$1(a8){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b=this,a=null,a0="Bom dia, tudo bem?",a1=b.a,a2=a1.a.d.b,a3=A.bML(a8.a),a4=a1.a.f,a5=a4==null,a6=a5?a:A.pj(a4.Q,a4.e),a7=a6===B.nh||a6===B.kX||a6===B.ds
-if(!a5)s=a6===B.eI||a4.x.a!==0
+$1(a7){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b=this,a=null,a0=b.a,a1=a0.a.d.b,a2=A.bML(a7.a),a3=a0.a.f,a4=a3==null,a5=a4?a:A.pj(a3.Q,a3.e),a6=a5===B.nh||a5===B.kX||a5===B.ds
+if(!a4)s=a5===B.eI||a3.x.a!==0
 else s=!1
-r=s?a4:a
-if(a5)q=B.d4
-else{a5=a4.c
-s=a4.gfk()
-p=a4.x
+r=s?a3:a
+if(a4)q=B.d4
+else{a4=a3.c
+s=a3.gfk()
+p=a3.x
 o=t.N
-q=A.a1(["cliente",a2,"parcela",""+a5,"valor",$.aC().O((s.a-p.a)/100),"vencimento",A.c9(a4.e),"pix",a3],o,o)}a5=a1.a
-n=a5.e
+q=A.a1(["cliente",a1,"parcela",""+a4,"valor",$.aC().O((s.a-p.a)/100),"vencimento",A.c9(a3.e),"pix",a2],o,o)}a4=a0.a
+n=a4.e
 s=b.b
 if(s==null)s=a
 else s=s.gFP()&&s.ay&&s.c!==B.lj
 m=s===!0
-l=a5.d.d
+l=a4.d.d
 if(l==null)l=""
 k=B.m.bx(l).length!==0
-j=new A.b9f(a1,m,k,l)
-a5=A.b([j.$3(a0,B.ajh,a0)],t.nn)
+j=new A.b9f(a0,m,k,l)
+a4=A.b([j.$3("Bom dia",B.ajh,"Bom dia")],t.nn)
 if(n!=null&&b.c!=null){s=n.at!=null?"Renegocia\xe7\xe3o":"Novo empr\xe9stimo"
-a5.push(j.$3(s,B.aiY,A.c4E(a1.a.d,n,b.c)))}if(a7)a5.push(j.$3("Parcela vence hoje",B.aiv,A.bMe(a8.c,q)))
-if(a7)a5.push(j.$3("Lembrete de pagamento",B.aiN,A.bMe(a8.d,q)))
-if(r!=null){s=m&&k?new A.b96(a1,a2,r,l):a
-a5.push(new A.x5("Recibo (PDF)",B.Is,"Gera o recibo em PDF e abre o compartilhamento (escolha o WhatsApp).",a,new A.b97(a2,r),s))}s=b.d
+a4.push(j.$3(s,B.aiY,A.c4E(a0.a.d,n,b.c)))}if(a6)a4.push(j.$3("Parcela vence hoje",B.aiv,A.bMe(a7.c,q)))
+if(a6)a4.push(j.$3("Lembrete de pagamento",B.aiN,A.bMe(a7.d,q)))
+if(r!=null){s=m&&k?new A.b96(a0,a1,r,l):a
+a4.push(new A.x5("Recibo (PDF)",B.Is,"Gera o recibo em PDF e abre o compartilhamento (escolha o WhatsApp).",a,new A.b97(a1,r),s))}s=b.d
 p=s!=null
-if(p&&J.iQ(s))a5.push(j.$3("Resumo das parcelas",B.aj7,A.bNA(a1.a.d,s,a,a)))
-if(p&&A.c5s(s)){p=j.$3("Resumo com juros de atraso ("+A.ZK(a1.gpW().b)+")",B.It,A.bNA(a1.a.d,s,a1.w,a1.gpW()))
+if(p&&J.iQ(s))a4.push(j.$3("Resumo das parcelas",B.aj7,A.bNA(a0.a.d,s,a,a)))
+if(p&&A.c5s(s)){p=j.$3("Resumo com juros de atraso ("+A.ZK(a0.gpW().b)+")",B.It,A.bNA(a0.a.d,s,a0.w,a0.gpW()))
 o=p.a
 i=p.b
 h=p.c
 g=p.e
 p=p.f
-a5.push(new A.x5(o,i,h,a1.atn(s),g,p))}s=b.e
+a4.push(new A.x5(o,i,h,a0.atn(s),g,p))}s=b.e
 p=A.f("Enviar pelo WhatsApp",a,a,a,a,s.r,a,a,a)
-o=a1.a
+o=a0.a
 o=m?o.d.b+" \xb7 toque na mensagem para abrir o SEU WhatsApp, ou em API para o sistema enviar agora.":o.d.b+" \xb7 toque para abrir seu WhatsApp com a mensagem pronta."
 i=t.p
 s=A.b([p,B.aB,A.f(o,a,a,a,a,s.Q,a,a,a),B.W],i)
-for(p=a5.length,o=b.f,f=0;f<a5.length;a5.length===p||(0,A.B)(a5),++f){e=a5[f]
+for(p=a4.length,o=b.f,f=0;f<a4.length;a4.length===p||(0,A.B)(a4),++f){e=a4[f]
 h=A.bb(e.b,A.j(o).ax.b,a,a)
 g=A.f(e.a,1,B.av,a,a,a,a,a,a)
 d=A.f(e.c,2,B.av,a,a,a,a,a,a)
 c=A.b([],i)
-if(e.f!=null)B.i.L(c,A.b([new A.ago(new A.b98(a1,o,e),a),B.fd],i))
+if(e.f!=null)B.i.L(c,A.b([new A.ago(new A.b98(a0,o,e),a),B.fd],i))
 c.push(B.pt)
-h=A.b([A.fq(!1,a,a,a,!0,a,a,a,!0,a,h,a,a,a,a,new A.b99(a1,o,e),!1,a,a,a,a,d,a,g,a,A.aA(c,B.G,B.u,B.ag,0,a),a)],i)
+h=A.b([A.fq(!1,a,a,a,!0,a,a,a,!0,a,h,a,a,a,a,new A.b99(a0,o,e),!1,a,a,a,a,d,a,g,a,A.aA(c,B.G,B.u,B.ag,0,a),a)],i)
 g=e.d
 if(g!=null)h.push(g)
 s.push(new A.a0G(B.hx,A.ai(h,B.as,B.u,B.ag),a))}return A.ai(s,B.as,B.u,B.ag)},
@@ -127997,7 +127997,7 @@ k=A.f("Vers\xe3o 1.0.0 \xb7 Flutter + Supabase",h,h,h,h,l,h,h,h)
 if(l==null)l=h
 else{j=A.j(a).ax
 i=j.rx
-l=l.Y(i==null?j.k3:i)}return A.e5(f,A.bH(new A.d1(B.of,A.hO(A.b([B.acC,d,B.a8,new A.bA(c,B.aC,h,h),B.aT,B.acD,s,B.a8,B.buZ,B.aT,r,B.a8,B.bv3,B.aT,B.bwJ,q,B.a8,B.bwL,B.aT,p,B.a8,B.bv1,B.aT,o,B.a8,B.bv0,B.aT,e,B.a8,new A.bA(A.ai(A.b([A.aA(A.b([n,B.co,A.aR(A.ai(A.b([m,k,A.f("Build 20261128145344",h,h,h,h,l,h,h,h)],b),B.ae,B.u,B.x),1)],b),B.G,B.u,B.x,0,h),B.al,B.bux],b),B.ae,B.u,B.x),B.aC,h,h)],b),h,B.aQ,h,h,!1),h),h,h),h,h)}}
+l=l.Y(i==null?j.k3:i)}return A.e5(f,A.bH(new A.d1(B.of,A.hO(A.b([B.acC,d,B.a8,new A.bA(c,B.aC,h,h),B.aT,B.acD,s,B.a8,B.buZ,B.aT,r,B.a8,B.bv3,B.aT,B.bwJ,q,B.a8,B.bwL,B.aT,p,B.a8,B.bv1,B.aT,o,B.a8,B.bv0,B.aT,e,B.a8,new A.bA(A.ai(A.b([A.aA(A.b([n,B.co,A.aR(A.ai(A.b([m,k,A.f("Build 20261128191016",h,h,h,h,l,h,h,h)],b),B.ae,B.u,B.x),1)],b),B.G,B.u,B.x,0,h),B.al,B.bux],b),B.ae,B.u,B.x),B.aC,h,h)],b),h,B.aQ,h,h,!1),h),h,h),h,h)}}
 A.ay7.prototype={
 $1(a){return this.a.aw($.bxC().gex(),t.vl).it(a.ga4(a))},
 $S:809}
