@@ -71,6 +71,79 @@
   <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://othzbbmrdwxnzmnhrhlu.supabase.co" crossorigin>
+
+  <!--
+    FANTASMA DE DIGITAÇÃO (iOS) — a trava que faltava, 07/12/2026.
+
+    Sintoma, com foto: no iPhone o campo aparece DESENHADO DUAS VEZES, a cópia
+    fora do lugar (o telefone "(31) 97170" por cima do nome do cliente), e ela
+    CONTINUA NA TELA depois de trocar de página.
+
+    É esse "continua depois de trocar de página" que muda o diagnóstico, e por
+    isso as três tentativas anteriores erraram o alvo (remontar menos a lista
+    em 30/10, o motor 3.47.9 em 16/11, o skwasm em 21/11, o FocoAoAbrir em
+    01/12): a tela do Flutter é repintada a cada quadro, então quadro preso
+    NÃO sobrevive a uma troca de rota. Quem sobrevive é DOM — e o Flutter web
+    mantém dois conjuntos de elementos de verdade por cima da tela:
+
+      1. `.flt-text-editing` — o campo escondido que recebe o teclado. Existe
+         SEMPRE que se digita, sem depender de mais nada.
+      2. `flt-semantics` — a árvore de acessibilidade. Ligada, ela guarda
+         TEXTO DE VERDADE no DOM (`createTextNode(label)`) e cria um `<input>`
+         por campo de texto. É a única das duas que explica o segundo
+         fantasma da foto: a palavra "Cliente" (o título da barra) sobre o
+         nome do cliente, numa página que nem tem campo de telefone.
+
+    Os dois são escondidos SÓ por `color: transparent` — e `color` não é
+    herdado por campo de formulário nem vence o `-webkit-text-fill-color`,
+    que é quem manda no texto no Safari. O motor documenta a própria
+    fragilidade, em `semantics/semantics.dart`:
+
+        // Make all semantics transparent. Use `filter` instead of `opacity`
+        // attribute because `filter` is stronger. `opacity` does not apply to
+        // some elements, particularly on iOS
+
+    Daí estas regras: a propriedade que o iOS de fato honra, nos dois
+    caminhos. O que elas escondem já era para estar invisível.
+
+    ⚠️ NÃO acrescentar `opacity: 0` aqui. O motor seta `opacity = '1'` no
+    campo de edição DE PROPÓSITO — elemento transparente por opacidade não
+    recebe foco nem levanta o teclado no Safari, ou seja, apagaria a
+    digitação inteira para consertar a aparência dela. A transparência tem de
+    ser só de COR.
+
+    NÃO atrapalha leitor de tela: texto transparente continua sendo lido, e é
+    exatamente por isso que o motor usa transparência em vez de
+    `display: none`.
+
+    Conferido no app PUBLICADO antes de escrever, sondando elemento por
+    elemento: `flt-text-editing-host` e `flt-semantics-host` vivem no DOM
+    comum (não em shadow DOM), então regra deste arquivo alcança os dois, e
+    os três alvos passam a computar `-webkit-text-fill-color` transparente
+    com a opacidade intacta em 1.
+
+    Limite honesto: Safari de iPhone não se reproduz nesta máquina, então o
+    que está provado é o ALCANCE da regra, não o sumiço do fantasma. Se ele
+    voltar mesmo assim, caiu a hipótese de DOM e o que sobra é o motor
+    (3.50.0 com a migração material_ui) ou o renderizador.
+  -->
+  <style>
+    .flt-text-editing,
+    flt-semantics,
+    flt-semantics * {
+      color: transparent !important;
+      -webkit-text-fill-color: transparent !important;
+      caret-color: transparent !important;
+      text-shadow: none !important;
+    }
+
+    flt-semantics input,
+    flt-semantics textarea {
+      background-color: transparent !important;
+      border: none !important;
+      outline: none !important;
+    }
+  </style>
 </head>
 <body>
   <!--
