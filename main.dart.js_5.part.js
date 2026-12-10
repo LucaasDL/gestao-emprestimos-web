@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-bsn(d,e){var x=0,w=A.r(y.f),v,u=2,t=[],s,r,q,p,o,n,m,l,k,j
-var $async$bsn=A.t(function(f,g){if(f===1){t.push(g)
+bsz(d,e){var x=0,w=A.t(y.f),v,u=2,t=[],s,r,q,p,o,n,m,l,k,j
+var $async$bsz=A.u(function(f,g){if(f===1){t.push(g)
 x=u}for(;;)switch(x){case 0:p=b.G
 o=new p.Blob(A.b([d],y.l),{type:"application/pdf"})
 n=y.k
@@ -12,7 +12,7 @@ try{k=l.canShare(m)}catch(i){k=!1}x=k?3:4
 break
 case 3:u=6
 x=9
-return A.h(A.hE(l.share(m),y.a),$async$bsn)
+return A.h(A.hE(l.share(m),y.a),$async$bsz)
 case 9:x=1
 break
 u=2
@@ -32,11 +32,11 @@ q.href=r
 q.download=e
 q.click()
 p.URL.revokeObjectURL(r)
-case 1:return A.p(v,w)
-case 2:return A.o(t.at(-1),w)}})
-return A.q($async$bsn,w)},
-ZJ(d,e){var x=0,w=A.r(y.f),v,u,t,s
-var $async$ZJ=A.t(function(f,g){if(f===1)return A.o(g,w)
+case 1:return A.q(v,w)
+case 2:return A.p(t.at(-1),w)}})
+return A.r($async$bsz,w)},
+ZK(d,e){var x=0,w=A.t(y.f),v,u,t,s
+var $async$ZK=A.u(function(f,g){if(f===1)return A.p(g,w)
 for(;;)switch(x){case 0:t=e.x
 if(t.a===0)t=e.gfn()
 v=e.c
@@ -44,14 +44,14 @@ u=e.z
 u=u!=null?"Pagamento recebido em "+A.c9(u)+".":"Pagamento recebido."
 s=B
 x=3
-return A.h(C.bMJ(d,e.e,v,u,t).jz(),$async$ZJ)
+return A.h(C.bMV(d,e.e,v,u,t).jz(),$async$ZK)
 case 3:x=2
-return A.h(s.bsn(g,"Recibo parcela "+v+".pdf"),$async$ZJ)
-case 2:return A.p(null,w)}})
-return A.q($async$ZJ,w)}}
+return A.h(s.bsz(g,"Recibo parcela "+v+".pdf"),$async$ZK)
+case 2:return A.q(null,w)}})
+return A.r($async$ZK,w)}}
 A=c[0]
 C=c[5]
 B=a.updateHolder(c[4],B)
 var z=a.updateTypes([])
 var y={k:A.aj("y<bO>"),l:A.aj("y<oH>"),a:A.aj("A?"),f:A.aj("~")}};
-(a=>{a["w6WqlAg7f6y0DsnGiNpxPGxzvpQ="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["ZsjePmUEj29WPkUE5d/tvXk2W6Q="]=a.current})($__dart_deferred_initializers__);
