@@ -124405,7 +124405,7 @@ break}s=3
 return A.f(A.a_y(),$async$Bx)
 case 3:o=b
 if(o==null||o.length===0){s=1
-break}if(o!=="20261224201713")p.skJ(!0)
+break}if(o!=="20261225014128")p.skJ(!0)
 case 1:return A.m(q,r)}})
 return A.n($async$Bx,r)},
 L4(){var s=0,r=A.o(t.NY),q,p=this,o
@@ -124415,7 +124415,7 @@ return A.f(A.a_y(),$async$L4)
 case 3:o=b
 if(o==null||o.length===0){q=B.bg6
 s=1
-break}if(o==="20261224201713"){q=B.bg4
+break}if(o==="20261225014128"){q=B.bg4
 s=1
 break}p.skJ(!0)
 q=B.bg5
@@ -132174,7 +132174,7 @@ k=A.d("Vers\xe3o 1.0.0 \xb7 Flutter + Supabase",h,h,h,h,l,h,h,h)
 if(l==null)l=h
 else{j=A.j(a).ax
 i=j.rx
-l=l.S(i==null?j.k3:i)}return A.dt(f,A.bG(new A.d7(B.op,A.fQ(A.b([B.ada,d,B.a3,new A.bm(c,B.at,h,h),B.aR,B.adb,s,B.a3,B.bxe,B.aR,r,B.a3,B.bxj,B.aR,B.byZ,q,B.a3,B.bz0,B.aR,p,B.a3,B.bxh,B.aR,o,B.a3,B.bxg,B.aR,e,B.a3,new A.bm(A.ad(A.b([A.au(A.b([n,B.c3,A.aI(A.ad(A.b([m,k,A.d("Build 20261224201713",h,h,h,h,l,h,h,h)],b),B.a0,B.r,B.v),1)],b),B.E,B.r,B.v,0,h),B.Y,B.bwN],b),B.a0,B.r,B.v),B.at,h,h)],b),h,B.aL,h,h,!1),h),h,h),h,h)}}
+l=l.S(i==null?j.k3:i)}return A.dt(f,A.bG(new A.d7(B.op,A.fQ(A.b([B.ada,d,B.a3,new A.bm(c,B.at,h,h),B.aR,B.adb,s,B.a3,B.bxe,B.aR,r,B.a3,B.bxj,B.aR,B.byZ,q,B.a3,B.bz0,B.aR,p,B.a3,B.bxh,B.aR,o,B.a3,B.bxg,B.aR,e,B.a3,new A.bm(A.ad(A.b([A.au(A.b([n,B.c3,A.aI(A.ad(A.b([m,k,A.d("Build 20261225014128",h,h,h,h,l,h,h,h)],b),B.a0,B.r,B.v),1)],b),B.E,B.r,B.v,0,h),B.Y,B.bwN],b),B.a0,B.r,B.v),B.at,h,h)],b),h,B.aL,h,h,!1),h),h,h),h,h)}}
 A.aA_.prototype={
 $1(a){return this.a.ac($.bCw().geo(),t.vl).iz(a.ga4(a))},
 $S:875}
@@ -135417,7 +135417,7 @@ return A.n($async$BY,r)},
 aKi(a,b){if(b==null)return
 A.zq(new A.bbH(this.gbc().ac($.m2(),t.Rz),a,b),t.P)},
 aHl(a,b){var s=this,r=s.gbc(),q=r.ac($.eR().gfc(),t.c0),p=r.ac($.og(),t.ad),o=r.ac($.a0i(),t.U5),n=r.ac($.j1(),t.eB)
-A.zq(new A.bbF(s,o,b,s.c.P(t.q).f,q,s.at,n,p,a),t.P)},
+A.zq(new A.bbF(s,o,b,s.c.P(t.q).f,n,q,s.at,p,a),t.P)},
 B(a0){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c=this,b=null,a=c.gbc()
 if(!a.O($.eS(),t.y))return A.dt(A.dQ(b,A.a16(new A.bbO(a0)),B.yo),A.bG(new A.a_(B.aL,A.d("Voc\xea n\xe3o tem permiss\xe3o para criar empr\xe9stimos.",b,b,b,b,A.j(a0).ok.z,B.aQ,b,b),b),b,b),b,b)
 s=a.O($.eR(),t.VC)
@@ -135513,29 +135513,30 @@ d=n.c
 c=n.d
 b=new A.bbG(e,d,c)
 p=4
-a0=A
-a1=J
 s=7
-return A.f(n.e,$async$$0)
-case 7:m=a0.k8(a1.ds(a3,new A.bbD(n.f)))
-g=m
-l=g==null?null:g.d
-s=m==null?8:9
+return A.f(n.e.pJ(),$async$$0)
+case 7:m=a3
+if(!m.ch){s=1
+break}a0=A
+a1=J
+s=8
+return A.f(n.f,$async$$0)
+case 8:l=a0.k8(a1.ds(a3,new A.bbD(n.r)))
+g=l
+k=g==null?null:g.d
+s=l==null?9:10
 break
-case 8:s=10
+case 9:s=11
 return A.f(b.$1("n\xe3o achei o cadastro do cliente"),$async$$0)
-case 10:s=1
+case 11:s=1
 break
-case 9:s=l==null||B.m.aV(l).length===0?11:12
-break
-case 11:s=13
-return A.f(b.$1(m.b+" est\xe1 sem telefone no cadastro"),$async$$0)
-case 13:s=1
+case 10:s=k==null||B.m.aV(k).length===0?12:13
 break
 case 12:s=14
-return A.f(n.r.pJ(),$async$$0)
-case 14:k=a3
-j=k.gNd()
+return A.f(b.$1(l.b+" est\xe1 sem telefone no cadastro"),$async$$0)
+case 14:s=1
+break
+case 13:j=m.gNd()
 s=j!=null?15:16
 break
 case 15:s=17
@@ -135543,9 +135544,9 @@ return A.f(b.$1(j),$async$$0)
 case 17:s=1
 break
 case 16:s=18
-return A.f(e.qy("emprestimo",d,new A.bbE(n.a,k,n.w,l,m,n.x),"novo empr\xe9stimo",l),$async$$0)
+return A.f(e.qy("emprestimo",d,new A.bbE(n.a,m,n.w,k,l,n.x),"novo empr\xe9stimo",k),$async$$0)
 case 18:i=a3
-c.ad(A.aY(null,null,null,null,null,B.y,null,A.d(i==null?"Resumo enviado no WhatsApp de "+m.b+".":u.L+i,null,null,null,null,null,null,null,null),null,B.L,null,null,null,null,null,null,null,null,null,null))
+c.ad(A.aY(null,null,null,null,null,B.y,null,A.d(i==null?"Resumo enviado no WhatsApp de "+l.b+".":u.L+i,null,null,null,null,null,null,null,null),null,B.L,null,null,null,null,null,null,null,null,null,null))
 p=2
 s=6
 break
@@ -137642,7 +137643,7 @@ case 6:case 1:return A.m(q,r)
 case 2:return A.l(o.at(-1),r)}})
 return A.n($async$Jp,r)},
 aHm(a,b){var s=this,r=s.gbc(),q=r.ac($.eR().gfc(),t.c0),p=r.ac($.og(),t.ad),o=r.ac($.a0i(),t.U5),n=r.ac($.j1(),t.eB),m=s.c.P(t.q).f,l=s.at
-A.zq(new A.bn5(s,o,b,m,q,s.a.d.b,n,p,a,l),t.P)},
+A.zq(new A.bn5(s,o,b,m,n,q,s.a.d.b,p,a,l),t.P)},
 ga9_(){var s,r=this.gbc(),q=$.auC(),p=this.gve()
 p=A.T(p,A.u(p).c)
 s=this.ch
@@ -137789,30 +137790,31 @@ c=n.c
 b=n.d
 a=new A.bn6(d,c,b)
 p=4
-a1=A
-a2=J
 s=7
-return A.f(n.e,$async$$0)
-case 7:m=a1.k8(a2.ds(a4,new A.bn3(n.f)))
-g=m
-l=g==null?null:g.d
-s=m==null?8:9
+return A.f(n.e.pJ(),$async$$0)
+case 7:m=a4
+if(!m.ch){s=1
+break}a1=A
+a2=J
+s=8
+return A.f(n.f,$async$$0)
+case 8:l=a1.k8(a2.ds(a4,new A.bn3(n.r)))
+g=l
+k=g==null?null:g.d
+s=l==null?9:10
 break
-case 8:s=10
+case 9:s=11
 return A.f(a.$1("n\xe3o achei o cadastro do cliente"),$async$$0)
-case 10:s=1
+case 11:s=1
 break
-case 9:s=l==null||B.m.aV(l).length===0?11:12
-break
-case 11:s=13
-return A.f(a.$1(m.b+" est\xe1 sem telefone no cadastro"),$async$$0)
-case 13:s=1
+case 10:s=k==null||B.m.aV(k).length===0?12:13
 break
 case 12:s=14
-return A.f(n.r.pJ(),$async$$0)
-case 14:k=a4
-f=k.gNd()
-if(f==null)f=k.c!==B.lw?null:"o WhatsApp Oficial n\xe3o envia texto livre"
+return A.f(a.$1(l.b+" est\xe1 sem telefone no cadastro"),$async$$0)
+case 14:s=1
+break
+case 13:f=m.gNd()
+if(f==null)f=m.c!==B.lw?null:"o WhatsApp Oficial n\xe3o envia texto livre"
 j=f
 s=j!=null?15:16
 break
@@ -137821,9 +137823,9 @@ return A.f(a.$1(j),$async$$0)
 case 17:s=1
 break
 case 16:s=18
-return A.f(d.qy("emprestimo",c,new A.bn4(n.a,n.w,l,m,n.x,n.y),"renegocia\xe7\xe3o",l),$async$$0)
+return A.f(d.qy("emprestimo",c,new A.bn4(n.a,n.w,k,l,n.x,n.y),"renegocia\xe7\xe3o",k),$async$$0)
 case 18:i=a4
-b.ad(A.aY(null,null,null,null,null,B.y,null,A.d(i==null?"Renegocia\xe7\xe3o enviada no WhatsApp de "+m.b+".":"Renegociada, mas a mensagem n\xe3o foi: "+i,null,null,null,null,null,null,null,null),null,B.L,null,null,null,null,null,null,null,null,null,null))
+b.ad(A.aY(null,null,null,null,null,B.y,null,A.d(i==null?"Renegocia\xe7\xe3o enviada no WhatsApp de "+l.b+".":"Renegociada, mas a mensagem n\xe3o foi: "+i,null,null,null,null,null,null,null,null),null,B.L,null,null,null,null,null,null,null,null,null,null))
 p=2
 s=6
 break
@@ -140000,7 +140002,7 @@ case 6:case 1:return A.m(q,r)
 case 2:return A.l(o.at(-1),r)}})
 return A.n($async$v_,r)},
 ayU(a,b){var s=this.gbc(),r=s.ac($.h0().gfc(),t.hR),q=s.ac($.eR().gfc(),t.c0),p=s.ac($.j1(),t.eB),o=s.ac($.og(),t.ad),n=s.ac($.a0i(),t.U5),m=this.c.P(t.q).f
-A.zq(new A.blJ(n,this.a.d,m,r,q,p,b,a,o),t.P)},
+A.zq(new A.blJ(n,this.a.d,m,p,r,q,b,a,o),t.P)},
 B(a){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=null,c=t.e.a(A.j(a).c.h(0,A.ah(t.v)))
 c.toString
 s=A.j(a).ok
@@ -140040,40 +140042,41 @@ c=n.b
 b=n.c
 a=new A.blK(d,c,b)
 p=4
-a1=A
-a2=J
 s=7
-return A.f(n.d,$async$$0)
-case 7:m=a1.k8(a2.ds(a4,new A.blG(c)))
-s=m==null?8:9
-break
-case 8:s=10
-return A.f(a.$1("n\xe3o achei o empr\xe9stimo desta parcela"),$async$$0)
-case 10:s=1
-break
-case 9:a1=A
+return A.f(n.d.pJ(),$async$$0)
+case 7:m=a4
+if(!m.ch){s=1
+break}a1=A
 a2=J
-s=11
+s=8
 return A.f(n.e,$async$$0)
-case 11:l=a1.k8(a2.ds(a4,new A.blH(m)))
-f=l
-k=f==null?null:f.d
-s=l==null?12:13
+case 8:l=a1.k8(a2.ds(a4,new A.blG(c)))
+s=l==null?9:10
 break
-case 12:s=14
+case 9:s=11
+return A.f(a.$1("n\xe3o achei o empr\xe9stimo desta parcela"),$async$$0)
+case 11:s=1
+break
+case 10:a1=A
+a2=J
+s=12
+return A.f(n.f,$async$$0)
+case 12:k=a1.k8(a2.ds(a4,new A.blH(l)))
+f=k
+j=f==null?null:f.d
+s=k==null?13:14
+break
+case 13:s=15
 return A.f(a.$1("n\xe3o achei o cadastro do cliente"),$async$$0)
-case 14:s=1
+case 15:s=1
 break
-case 13:s=k==null||B.m.aV(k).length===0?15:16
-break
-case 15:s=17
-return A.f(a.$1(l.b+" est\xe1 sem telefone no cadastro"),$async$$0)
-case 17:s=1
+case 14:s=j==null||B.m.aV(j).length===0?16:17
 break
 case 16:s=18
-return A.f(n.f.pJ(),$async$$0)
-case 18:j=a4
-i=j.gNd()
+return A.f(a.$1(k.b+" est\xe1 sem telefone no cadastro"),$async$$0)
+case 18:s=1
+break
+case 17:i=m.gNd()
 s=i!=null?19:20
 break
 case 19:s=21
@@ -140081,9 +140084,9 @@ return A.f(a.$1(i),$async$$0)
 case 21:s=1
 break
 case 20:s=22
-return A.f(d.qy("parcela",c.a,new A.blI(l,c,n.r,n.w,n.x,k),"recibo",k),$async$$0)
+return A.f(d.qy("parcela",c.a,new A.blI(k,c,n.r,n.w,n.x,j),"recibo",j),$async$$0)
 case 22:h=a4
-b.ad(A.aY(null,null,null,null,null,B.y,null,A.d(h==null?"Recibo enviado no WhatsApp de "+l.b+".":u.X+h,null,null,null,null,null,null,null,null),null,B.L,null,null,null,null,null,null,null,null,null,null))
+b.ad(A.aY(null,null,null,null,null,B.y,null,A.d(h==null?"Recibo enviado no WhatsApp de "+k.b+".":u.X+h,null,null,null,null,null,null,null,null),null,B.L,null,null,null,null,null,null,null,null,null,null))
 p=2
 s=6
 break
