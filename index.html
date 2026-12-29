@@ -81,6 +81,14 @@
   <link rel="preconnect" href="https://othzbbmrdwxnzmnhrhlu.supabase.co" crossorigin>
 
   <script>
+    // O toque em "Nova versão disponível" abre "?v=<versão>", um endereço que
+    // nenhum cache conhece. Aqui ele volta ao normal, sem recarregar.
+    if (/[?&]v=/.test(location.search)) {
+      history.replaceState(history.state, '', location.pathname + location.hash);
+    }
+  </script>
+
+  <script>
     // PRELOAD CONDICIONAL do main.dart.js — ver o item 1 do comentário acima.
     //
     // A condição ESPELHA a allowlist do carregador do Flutter, copiada do
@@ -114,7 +122,8 @@
       var l = document.createElement('link');
       l.rel = 'preload';
       l.as = 'script';
-      l.href = 'main.dart.js';
+      // O MESMO endereço que o flutter_bootstrap.js monta, senão baixa duas vezes.
+      l.href = 'main.dart.js?v=20261229103312';
       document.head.appendChild(l);
     })();
   </script>
@@ -201,6 +210,7 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script src="flutter_bootstrap.js" async></script>
+  <!-- O deploy_web.ps1 troca 20261229103312 pelo número da versão publicada. -->
+  <script src="flutter_bootstrap.js?v=20261229103312" async></script>
 </body>
 </html>
